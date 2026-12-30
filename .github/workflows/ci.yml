@@ -4,6 +4,6 @@ name: CI
 
 jobs:
   ci:
-    uses: reitermarkus/.github/.github/workflows/cargo-build-publish.yml@b86c845549771597a7e73d32eec67c54a6760f30 # main
+    uses: reitermarkus/.github/.github/workflows/cargo-build-publish.yml@afc60782f9ed65c9213e5ca7bd0ca2b0545b4936 # main
     secrets:
       CRATESIO_TOKEN: ${{ secrets.CRATESIO_TOKEN }}
